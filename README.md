@@ -42,6 +42,9 @@ umbra-media-toolkit/
 ├── LICENSE                                   # MIT
 ├── requirements.txt                          # requests>=2.31.0
 ├── examples/                                 # Real 4K output showcase samples
+├── packages/                                 # Ready-to-upload POSIX .zip skill bundles
+│   ├── umbra-multimodel-4k-video-workbuddy-skill.zip
+│   └── senapi-media-gen-openclaw-skill.zip
 ├── xiaobei_senapi_adapter/                   # Drop-in OpenClaw / xiaobei single-key skill
 │   ├── README.md                             # 3-minute setup for TeamWiseFlow/xiaobei
 │   ├── openclaw_provider_patch.example.json  # Provider snippet for ~/.openclaw/openclaw.json
@@ -52,6 +55,15 @@ umbra-media-toolkit/
     ├── SKILL.md                              # WorkBuddy Skill specification
     └── senapi_quick_gen.py                   # Standalone 4K image & 2K video generator
 ```
+
+---
+
+## 1-Click Skill Packages (Ready to Import)
+
+All `.zip` bundles are built with strict POSIX forward slashes (`/`), allowlisted text/code files only, and zero hardcoded secrets:
+
+- **WorkBuddy / SkillHub Package**: [Download `umbra-multimodel-4k-video-workbuddy-skill.zip`](https://github.com/huanggaoxian343-crypto/umbra-media-toolkit/raw/main/packages/umbra-multimodel-4k-video-workbuddy-skill.zip)
+- **OpenClaw (`TeamWiseFlow/xiaobei`) Package**: [Download `senapi-media-gen-openclaw-skill.zip`](https://github.com/huanggaoxian343-crypto/umbra-media-toolkit/raw/main/packages/senapi-media-gen-openclaw-skill.zip)
 
 ---
 

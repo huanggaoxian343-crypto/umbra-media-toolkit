@@ -1,0 +1,22 @@
+{
+  "_comment": "Merge this provider block into ~/.openclaw/openclaw.json under models.providers. Keep actual key in env var SENAPI_API_KEY (never commit real secrets).",
+  "models": {
+    "providers": {
+      "senapi": {
+        "baseUrl": "https://yun.senapi.pro/v1",
+        "apiKey": "${SENAPI_API_KEY}",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "gpt-image-2.6-sunburst-4k",
+            "name": "GPT Image 2.6 Sunburst 4K (Image Generations)"
+          },
+          {
+            "id": "MiniMax-H3-933-1440p-10-15s",
+            "name": "MiniMax H3 933 2K Native Video (10-15s)"
+          }
+        ]
+      }
+    }
+  }
+}
